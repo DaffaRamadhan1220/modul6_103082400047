@@ -1,0 +1,39 @@
+# Build output
+/bin/
+/obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.nupkg
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.vs/
+*.vscode/
+
+# IDE files
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Git ignore for C# projects
+*.pidb
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
